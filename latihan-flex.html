@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Latihan Flexbox </title>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: rgb(123, 125, 124);
+           padding-bottom: 1000px;
+        }
+    /* latihan 1 */
+        .container{
+            width: 800px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color:white;
+            box-sizing: border-box;
+            display: flex;
+        }
+
+        .artikel{
+            flex:3;
+            order: 2;
+            padding: 10px;
+        
+        }
+
+        .sidebarsatu{
+            flex:1;
+            order:1;
+            padding: 10px;
+        }
+
+        .sidebardua{
+            flex:1;
+            order: 3;
+            padding: 10px;
+        }
+    
+        /* latihan 2 */
+
+        .container2{
+            width: 800px;
+            background-color: aquamarine;
+            margin:50px auto;
+            display: flex;
+            
+        }
+
+        .kolomsatu {
+            background-color: burlywood;
+            padding: 5px;
+        }
+
+        .kolomdua{
+            background-color: rgb(184, 255, 255);
+            padding: 5px;
+        }
+
+        .kolomtiga {
+            background-color: rgb(255, 159, 159);
+            padding: 5px;
+        }
+
+    </style>
+</head>
+<body>
+   <!-- latihan 1 -->
+    <div class="container">
+        <div class="artikel">
+             <h2>judul artikel</h2>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Veritatis illo eos soluta recusandae, nulla corrupti omnis voluptate vitae saepe aspernatur?</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Eos minus odit voluptatem laboriosam similique animi. Lorem ipsum dolor sit amet consectetur, adipisicing elit. Incidunt, eius?</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Vel ipsum cupiditate, fuga esse deleniti id sapiente minus ea cumque iste optio earum? At necessitatibus nisi quia ad aut voluptatibus consectetur!</p>
+            <p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Distinctio quaerat veniam tempore facilis aspernatur nobis vel deleniti ratione quidem. At doloremque earum dolorem eos porro consequatur amet. Dolore odit corporis impedit laborum mollitia accusantium quibusdam voluptate? Unde harum atque in quasi, maxime amet similique corrupti mollitia adipisci placeat, molestias reiciendis!</p>
+        </div>
+        <div class="sidebarsatu">
+            <h3>Sidebar Satu</h3>
+            <ul>
+                <li><a href="">link 1</a></li>
+                <li><a href="">link 2</a></li>
+                <li><a href="">link 3</a></li>
+                <li><a href="">link 4</a></li>
+                <li><a href="">link 5</a></li>
+            </ul>
+        </div>
+        <div class="sidebardua">
+            <h2>Sidebar Dua</h2>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Ratione nihil doloribus explicabo nulla dolorem voluptatem accusantium officiis voluptatibus dicta, cum quia vel modi optio qui, fugiat corrupti harum sunt. </p>
+        </div>
+    </div>
+
+    <!-- latihan 2 -->
+<hr>
+    <div class="container2">
+        <div class="kolomsatu">
+            <h3>layanan 1</h3>
+            <p>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Vero, iure.</p>
+        </div>
+        <div class="kolomdua">
+            <h3>layanan 2</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi sequi amet quidem temporibus blanditiis voluptates.</p>
+        </div>
+        <div class="kolomtiga">
+            <h3>layanan 3</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore, cupiditate!</p>
+        </div>
+    </div>
+</body>
+</html>
